@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://USERNAME.github.io/raw-food-canine-guide/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://rogueraw.com.au/cdn/shop/files/hero-feeding-banner.webp?v=1786406531&amp;width=1800</image:loc>
+      <image:title>Raw food canine feeding range for dogs</image:title>
+      <image:caption>Premium raw meats, organs and raw meaty bones for dogs</image:caption>
+    </image:image>
+  </url>
+</urlset>
