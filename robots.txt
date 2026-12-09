@@ -26,4 +26,5 @@ Allow: /
 User-agent: Bingbot
 Allow: /
 
-Sitemap: https://USERNAME.github.io/raw-food-canine-guide/sitemap.xml
+Sitemap: https://rogue-raw.github.io/raw-food-canine-guide/
+
